@@ -1,0 +1,2 @@
+## Introduction
+This repository will help you on the setup of the Raspberry Pi Zero W v1.1 which is used in the Doogie Mouse robot. Theses instructions assume that you have already the Raspberry peripherals such as mouse, keyboard and monitor connected on it. See the [hardware_instructions](https://github.com/doogie-mouse/doogie_hardware_setup) or [oficial Raspberry instructions](https://www.raspberrypi.org/documentation/setup/) for more informations.

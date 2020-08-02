@@ -42,7 +42,7 @@ simulation and the physical robot, however, it is of no use if not used within t
 [doogie_navigation]: https://github.com/doogie-mouse/doogie_base/tree/master/doogie_navigation
 
 [doogie_simulator]: https://github.com/doogie-mouse/doogie_simulator
-[doogie_gazebo]: https://github.com/doogie-mouse/doogie_base/tree/master/doogie_gazebo
+[doogie_gazebo]: https://github.com/doogie-mouse/doogie_simulator/tree/master/doogie_gazebo
 
 [doogie_robot]: https://github.com/doogie-mouse/doogie_robot
 [doogie_bringup]: https://github.com/doogie-mouse/doogie_robot/tree/master/doogie_bringup

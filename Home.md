@@ -14,5 +14,4 @@ Click on the links or see the right sidebar to be redirected to the page of inte
 [Hardware Setup]: https://github.com/Brazilian-Institute-of-Robotics/doogie/wiki/Hardware-Setup
 [Software Setup]: https://github.com/Brazilian-Institute-of-Robotics/doogie/wiki/Software-Setup
 [Repositories]: https://github.com/Brazilian-Institute-of-Robotics/doogie/wiki/Repositories
-[How to implement your own maze solver algorithm]: https://github.com/Brazilian-Institute-of-Robotics/doogie/wiki/How-to-implement-own-maze-solve-algorithm
 [Tutorials]: https://github.com/Brazilian-Institute-of-Robotics/doogie/wiki/Tutorials

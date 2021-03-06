@@ -6,7 +6,6 @@ This wiki is intended to bring together all information for the Doogie Mouse rob
 * **[Hardware Setup]:** Instructions for assembly the robot
 * **[Software Setup]:** Instructions for Raspberry Pi Zero and ROS setup
 * **[Repositories]:** A brief explanation about the repositories created and their links
-* **[How to implement your own maze solver algorithm]**
 * **[Tutorials]:** Some tutorials for robot testing purposes
 
 Click on the links or see the right sidebar to be redirected to the page of interest.

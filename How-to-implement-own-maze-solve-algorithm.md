@@ -1,1 +1,0 @@
-How to implement own maze solve algorithm

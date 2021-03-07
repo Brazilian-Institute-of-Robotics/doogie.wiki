@@ -24,6 +24,7 @@ Below is described what is the purpose of each package within these metapackages
 * **[doogie_control]**: Has configuration and process startup files for robot control
 * **[doogie_core]:** Comprise exclusive doogie robot C++ libraries common to other robot packages
 * **[doogie_description]**: Includes files with description of the robot model
+* **[doogie_localization]**: Provides localization capability for Doogie Robot
 * **[doogie_msgs]**: It comprises data structures (.msg and .action) created exclusively for Doogie Mouse
 * **[doogie_navigation]**: Covers the processes used for localization and robot navigation inside the maze. It also provides APIs to allow users to implement their own maze solve strategy
 * **[doogie_perception]**: Comprehend the node used to detect walls in the maze
@@ -42,6 +43,7 @@ simulation and the physical robot, however, it is of no use if not used within t
 [doogie_control]: https://github.com/doogie-mouse/doogie_base/tree/master/doogie_control
 [doogie_core]: https://github.com/Brazilian-Institute-of-Robotics/doogie_base/tree/master/doogie_core
 [doogie_description]: https://github.com/doogie-mouse/doogie_base/tree/master/doogie_description
+[doogie_localization]: https://github.com/doogie-mouse/doogie_base/tree/master/doogie_localization
 [doogie_msgs]: https://github.com/doogie-mouse/doogie_base/tree/master/doogie_msgs
 [doogie_navigation]: https://github.com/doogie-mouse/doogie_base/tree/master/doogie_navigation
 [doogie_perception]: https://github.com/Brazilian-Institute-of-Robotics/doogie_base/tree/master/doogie_perception
